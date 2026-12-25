@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delete Account - ToolBox 365</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #222; }
+    h1 { color: #0f172a; }
+    h2 { color: #1d4ed8; margin-top: 22px; }
+    a { color: #1d4ed8; }
+    .box { background: #f1f5f9; border-left: 4px solid #1d4ed8; padding: 14px 16px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Account &amp; Data Deletion Request</h1>
+  <p><strong>App:</strong> ToolBox 365 (<code>com.kyrodigitallab.toolbox365</code>)<br>
+  <strong>Developer:</strong> Kyro Digital Lab</p>
+
+  <h2>How to Request Account Deletion</h2>
+  <div class="box">
+    <ol>
+      <li>Send an email from the Google account linked to ToolBox 365 to <a href="mailto:kyrodigital.lab@gmail.com">kyrodigital.lab@gmail.com</a>.</li>
+      <li>Use the subject line: <strong>ToolBox 365 Account Deletion Request</strong>.</li>
+      <li>Include confirmation that you want your ToolBox 365 account and cloud-synced data permanently deleted.</li>
+    </ol>
+  </div>
+
+  <h2>Data That Will Be Deleted</h2>
+  <ul>
+    <li>Your Firebase Authentication account record (name, email address, and user ID)</li>
+    <li>All cloud-synced Notes, To-do List items, and Expense Tracker entries in Google Cloud Firestore</li>
+    <li>Cloud-synced favourite tools, recent tools, and tool usage history</li>
+  </ul>
+
+  <h2>Local Data on Your Device</h2>
+  <p>Reminders, downloaded files, and any data stored in Guest/Local Mode remain only on your device and are deleted immediately when you clear app storage or uninstall ToolBox 365.</p>
+
+  <h2>Data Kept &amp; Retention Period</h2>
+  <p>We process deletion requests within <strong>7 business days</strong>. Once deleted, your active account data cannot be recovered. Routine encrypted system logs or backups (if any) are automatically purged within <strong>30 days</strong>. No personal account data is retained after deletion unless required by applicable law.</p>
+
+  <h2>Contact</h2>
+  <p>Kyro Digital Lab &mdash; <a href="mailto:kyrodigital.lab@gmail.com">kyrodigital.lab@gmail.com</a></p>
+</body>
+</html>
